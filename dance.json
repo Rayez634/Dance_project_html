@@ -1,0 +1,5 @@
+{
+  "dbFunctions.js": "const fs = require('fs');\n\nfunction readDb(dbName = 'db.json') {\n    const data = fs.readFileSync(dbName, 'utf8');\n    return JSON.parse(data);\n}\n\nfunction writeDb(obj, dbName = 'db.json') {\n    if (!obj) { return console.log('No object provided to write to the database.'); }\n    try {\n        const jsonData = JSON.stringify(obj, null, 2);\n        fs.writeFileSync(dbName, jsonData, 'utf8');\n        return console.log('Successfully wrote to the database.');\n    } catch (error) {\n        return console.error('Error writing to the database:', error);\n    }\n}\n\nmodule.exports = { readDb, writeDb };",
+  "write.js": "const {writeDb} = require('./dbFunctions');\nconst obj = {\n    Hello: 'How are you?',\n};\nwriteDb(obj);",
+  "read.js": "const {readDb} = require('./dbFunctions');\n\nconsole.log(readDb());"
+}

@@ -1,6 +1,6 @@
-# Verbatim_project_html
+# Dance_project_html
 
-Welcome to the official frontend repository for **AsepticPack Solutions**. We specialize in innovative, sustainable, and aseptic food and beverage processing and packaging materials. This web platform serves as our digital storefront, interactive product catalog, sustainability tracker, and B2B client portal.
+Welcome to the official frontend repository for **Dance SOlutions**. We specialize in innovative, sustainable, and aseptic food and beverage processing and packaging materials. This web platform serves as our digital storefront, interactive product catalog, sustainability tracker, and B2B client portal.
 
 ---
 
@@ -18,10 +18,6 @@ Welcome to the official frontend repository for **AsepticPack Solutions**. We sp
 ---
 
 ##  About the Project
-Just like Just like industry leaders in aseptic carton packaging, **AsepticPack Solutions** bridges the gap between food safety, shelf-life extension, and environmental responsibility. Our frontend application allows dairy, juice, plant-based beverage, and liquid food manufacturers to:
-- Explore multi-layered carton configurations.
-- Calculate the carbon footprint reduction of switching to plant-based polymers and FSC-certified paperboard.
-- Request custom packaging prototypes and processing machinery consultations.
 
 ---
 
