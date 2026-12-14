@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register your interest in a Motion Dance School class.">
+  <title>Sign Up | Motion Dance School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="site-header">
+  <a class="logo" href="index.html"><span class="logo-mark">M</span> MOTION<span class="logo-light">DANCE</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="classes.html" data-page="classes.html">Classes</a>
+    <a href="instructors.html" data-page="instructors.html">Instructors</a>
+    <a href="gallery.html" data-page="gallery.html">Gallery</a>
+    <a class="nav-cta" href="signup.html" data-page="signup.html">Join a class <span>↗</span></a>
+  </nav>
+</header>
+
+<main>
+
+<section class="page-hero"><p class="breadcrumb">HOME / SIGN UP</p><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h1>Ready to take<br>the <em>first step?</em></h1><p class="lead">Tell us a little about yourself and the class you're interested in. We'll be in touch with the next steps.</p></section>
+<section class="signup-section section">
+  <div class="signup-copy"><p class="eyebrow">COME AS YOU ARE</p><h2>Join the<br><em>movement.</em></h2><p>Whether you're completely new to dance or looking to sharpen your skills, there's space for you here.</p><img class="signup-photo" src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1000&q=85" alt="Dancer practising expressive movement in a studio"><div class="signup-detail"><span>✳</span><div><strong>NO EXPERIENCE NEEDED</strong><small>Just bring yourself and a little curiosity.</small></div></div></div>
+  <form class="signup-form" id="signupForm" novalidate>
+    <div class="form-title"><h3>Registration form</h3><span>* Required fields</span></div>
+    <div class="form-row"><div class="field"><label for="fullName">FULL NAME *</label><input id="fullName" name="fullName" type="text" placeholder="Your name" required minlength="2"><small class="error" id="nameError"></small></div><div class="field"><label for="email">EMAIL ADDRESS *</label><input id="email" name="email" type="email" placeholder="you@example.com" required><small class="error" id="emailError"></small></div></div>
+    <div class="form-row"><div class="field"><label for="phone">PHONE NUMBER</label><input id="phone" name="phone" type="tel" placeholder="+254 700 000 000"></div><div class="field"><label for="danceStyle">DANCE STYLE *</label><select id="danceStyle" name="danceStyle" required><option value="">Choose a style</option><option>Hip-hop</option><option>Ballet</option><option>Salsa</option><option>Contemporary</option><option>Afro fusion</option></select><small class="error" id="styleError"></small></div></div>
+    <div class="field"><label for="experience">YOUR EXPERIENCE</label><select id="experience" name="experience"><option>I'm a beginner</option><option>Some experience</option><option>Intermediate</option><option>Advanced</option></select></div>
+    <label class="checkbox-row"><input type="checkbox" id="consent" required><span>I'm happy for Motion Dance School to contact me about classes. *</span></label><small class="error" id="consentError"></small>
+    <button class="button button-primary submit-button" type="submit">Send my sign-up <span>↗</span></button><p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+    <p class="form-footnote">Student project demo: connect this form to a backend or form service to receive real registrations.</p>
+  </form>
+</section>
+
+</main>
+
+<footer class="footer">
+  <a class="logo" href="index.html"><span class="logo-mark">M</span> MOTION<span class="logo-light">DANCE</span></a>
+  <p>Move with feeling. Grow with every step.</p>
+  <a href="#top" class="back-top">BACK TO TOP ↑</a>
+  <small>© 2026 Motion Dance School. Made for movement.</small>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>

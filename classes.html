@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Motion Dance School timetable and filter classes by dance style.">
+  <title>Classes | Motion Dance School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="site-header">
+  <a class="logo" href="index.html"><span class="logo-mark">M</span> MOTION<span class="logo-light">DANCE</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="classes.html" data-page="classes.html">Classes</a>
+    <a href="instructors.html" data-page="instructors.html">Instructors</a>
+    <a href="gallery.html" data-page="gallery.html">Gallery</a>
+    <a class="nav-cta" href="signup.html" data-page="signup.html">Join a class <span>↗</span></a>
+  </nav>
+</header>
+
+<main>
+
+<section class="page-hero"><p class="breadcrumb">HOME / CLASSES</p><p class="eyebrow">THE LINE-UP</p><h1>Make room<br>to <em>move.</em></h1><p class="lead">Find the style that speaks to you. Filter the timetable and pick a session that fits your week. All levels are welcome.</p></section>
+<section class="content-section white">
+  <div class="style-photo-grid" aria-label="Dance styles">
+    <article class="style-photo-card"><img src="https://skoolofhiphop.in/webAssets/img/aboutdance.png" alt="Students practising hip-hop choreography in a dance studio"><span>01 / HIP-HOP</span></article>
+    <article class="style-photo-card"><img src="https://static.wixstatic.com/media/b028eb_e11fec9184a04cc6a7610bca4e034059~mv2.jpg/v1/fill/w_980%2Ch_784%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ballet-dancer.jpg" alt="Ballet dancer practising a graceful studio pose" onerror="this.src='https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=85'"><span>02 / BALLET</span></article>
+    <article class="style-photo-card"><img src="https://assets.classbento.co.uk/images/class/group-salsa-dancing-class-london-600.jpg?v=1774828508" alt="Salsa dance partners moving together"><span>03 / SALSA</span></article>
+  </div>
+  <div class="filter-row"><label for="styleFilter">FILTER BY STYLE</label>
+    <select id="styleFilter"><option value="all">All dance styles</option><option value="hip-hop">Hip-hop</option><option value="ballet">Ballet</option><option value="salsa">Salsa</option><option value="contemporary">Contemporary</option><option value="afro">Afro fusion</option></select>
+    <span id="classCount" class="class-count">6 sessions</span>
+  </div>
+  <div class="table-wrap">
+    <table class="timetable">
+      <thead><tr><th>DAY</th><th>TIME</th><th>CLASS</th><th>LEVEL</th><th>INSTRUCTOR</th><th></th></tr></thead>
+      <tbody id="timetableBody">
+        <tr data-style="hip-hop"><td>Monday</td><td>4:00 PM</td><td><strong>Hip-hop foundations</strong><small>Groove, rhythm &amp; confidence</small></td><td><span class="level">Beginner</span></td><td>Jayden</td><td><a href="signup.html" class="table-link">Join ↗</a></td></tr>
+        <tr data-style="ballet"><td>Tuesday</td><td>5:30 PM</td><td><strong>Classical ballet</strong><small>Technique, posture &amp; grace</small></td><td><span class="level">All levels</span></td><td>Amara</td><td><a href="signup.html" class="table-link">Join ↗</a></td></tr>
+        <tr data-style="salsa"><td>Wednesday</td><td>6:00 PM</td><td><strong>Salsa social</strong><small>Partner work &amp; footwork</small></td><td><span class="level">Beginner</span></td><td>Mateo</td><td><a href="signup.html" class="table-link">Join ↗</a></td></tr>
+        <tr data-style="contemporary"><td>Thursday</td><td>4:30 PM</td><td><strong>Contemporary flow</strong><small>Creative movement &amp; expression</small></td><td><span class="level">Intermediate</span></td><td>Nia</td><td><a href="signup.html" class="table-link">Join ↗</a></td></tr>
+        <tr data-style="afro"><td>Friday</td><td>5:00 PM</td><td><strong>Afro fusion</strong><small>Energy, culture &amp; musicality</small></td><td><span class="level">All levels</span></td><td>Jayden</td><td><a href="signup.html" class="table-link">Join ↗</a></td></tr>
+        <tr data-style="hip-hop"><td>Saturday</td><td>10:00 AM</td><td><strong>Hip-hop choreography</strong><small>Learn a full routine</small></td><td><span class="level">Intermediate</span></td><td>Nia</td><td><a href="signup.html" class="table-link">Join ↗</a></td></tr>
+      </tbody>
+    </table><p id="noClasses" class="no-classes" hidden>No sessions found for this style. Try another filter.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <a class="logo" href="index.html"><span class="logo-mark">M</span> MOTION<span class="logo-light">DANCE</span></a>
+  <p>Move with feeling. Grow with every step.</p>
+  <a href="#top" class="back-top">BACK TO TOP ↑</a>
+  <small>© 2026 Motion Dance School. Made for movement.</small>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>

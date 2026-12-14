@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Watch dance videos and explore the Motion Dance School gallery.">
+  <title>Gallery | Motion Dance School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="site-header">
+  <a class="logo" href="index.html"><span class="logo-mark">M</span> MOTION<span class="logo-light">DANCE</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav" aria-label="Main navigation">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="classes.html" data-page="classes.html">Classes</a>
+    <a href="instructors.html" data-page="instructors.html">Instructors</a>
+    <a href="gallery.html" data-page="gallery.html">Gallery</a>
+    <a class="nav-cta" href="signup.html" data-page="signup.html">Join a class <span>↗</span></a>
+  </nav>
+</header>
+
+<main>
+
+<section class="page-hero"><p class="breadcrumb">HOME / GALLERY</p><p class="eyebrow">FEEL THE ENERGY</p><h1>A little look<br><em>inside.</em></h1><p class="lead">Catch a glimpse of the styles, sounds and sessions that make Motion feel like home. Choose a tab to switch the featured video.</p></section>
+<section class="content-section white">
+  <div class="photo-gallery" aria-label="Dance photography gallery">
+    <figure><img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=1000&q=85" alt="Dancers captured mid-movement in a studio"><figcaption>Movement / 01</figcaption></figure>
+    <figure><img src="https://cdn.myportfolio.com/539da4a7-7c3d-4b37-92f7-325bd9e4b497/e6f469f7-7bba-4f7b-b53c-04af95975591_rw_3840.jpg?h=0727eb7e5a1b1ae25a6e68bffc6829be" alt="Ballet dancer leaping through the air in a bright studio"><figcaption>Expression / 02</figcaption></figure>
+    <figure><img src="https://godance.tv/sites/default/files/users/1/liteblog/279/1645039044_28-fikiwiki-com-p-tantsi-krasivie-kartinki-29.jpg" alt="Salsa dancers holding a dramatic performance pose"><figcaption>Connection / 03</figcaption></figure>
+  </div>
+</section>
+<section class="content-section" style="background:#1d1d1d;color:white">
+  <div class="gallery-tabs" role="tablist" aria-label="Dance video categories">
+    <button class="tab active" data-video="hiphop" role="tab" aria-selected="true">Hip-hop</button><button class="tab" data-video="ballet" role="tab" aria-selected="false">Ballet</button><button class="tab" data-video="salsa" role="tab" aria-selected="false">Salsa</button>
+  </div>
+  <div class="video-panel"><div class="video-frame"><iframe id="danceVideo" src="https://www.youtube-nocookie.com/embed/ZWk19ILY1og" title="Dance class video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="video-caption"><span id="videoNumber">01 / HIP-HOP SESSION</span><p id="videoDescription">Find the beat. Own the floor.</p></div></div>
+  <p class="video-note">Videos are embedded from YouTube. Replace the sample video IDs in script.js with videos selected by your group.</p>
+</section>
+<section class="content-section white"><div class="section-heading"><div><p class="eyebrow">MORE TO EXPLORE</p><h2>Every style<br>has a <em>story.</em></h2></div><p>Our classes bring together technique, creativity and community. Come experience the movement for yourself.</p></div><div class="gallery-grid">
+  <article class="gallery-tile"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ZWk19ILY1og" title="Hip-hop dance video" loading="lazy" allowfullscreen></iframe></div><h3>Hip-hop</h3><p>Groove, rhythm and expression.</p></article>
+  <article class="gallery-tile"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="Ballet dance video" loading="lazy" allowfullscreen></iframe></div><h3>Ballet</h3><p>Strength, balance and technique.</p></article>
+  <article class="gallery-tile"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/8fO2gQ6W4eM" title="Salsa dance video" loading="lazy" allowfullscreen></iframe></div><h3>Salsa</h3><p>Music, partnership and footwork.</p></article>
+</div></section>
+
+</main>
+
+<footer class="footer">
+  <a class="logo" href="index.html"><span class="logo-mark">M</span> MOTION<span class="logo-light">DANCE</span></a>
+  <p>Move with feeling. Grow with every step.</p>
+  <a href="#top" class="back-top">BACK TO TOP ↑</a>
+  <small>© 2026 Motion Dance School. Made for movement.</small>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
